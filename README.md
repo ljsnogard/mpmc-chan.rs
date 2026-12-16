@@ -119,6 +119,6 @@ uses spin.
 - `#![no_std]`, but uses `alloc`: the channel's `Arc` core and the SlabList chunks
   for wait nodes are heap allocated. The ring buffer itself does not allocate.
 - Nightly toolchain (`gen_mcf2` requires nightly features).
-- Dependencies point at the Gitee default branches. Before release, pin `rev`
+- Dependencies point at the GitHub default branches. Before release, pin `rev`
   (or commit `Cargo.lock`); the local dev machine may need cached git checkouts
   when building offline.

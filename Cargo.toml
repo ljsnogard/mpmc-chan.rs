@@ -10,10 +10,10 @@ license = "AGPL-3.0-or-later"
 default = []
 
 [dependencies]
-# 依赖指向 Gitee 的默认分支；发布前应加 rev（或提交 Cargo.lock）固定版本。
+# 依赖指向 GitHub 的默认分支；发布前应加 rev（或提交 Cargo.lock）固定版本。
 # 注意：本机 cargo git db 只读时，离线构建需要已缓存的 checkout。
-abs_cancel = { git = "https://gitee.com/lino_snsalias/cancel_rs.git" }
-gen_mcf2 = { git = "https://gitee.com/lino_snsalias/cancel_rs.git" }
+abs_cancel = { git = "https://github.com/ljsnogard/cancel_rs.git" }
+gen_mcf2 = { git = "https://github.com/ljsnogard/cancel_rs.git" }
 
 [dev-dependencies]
 futures-lite = "2"
